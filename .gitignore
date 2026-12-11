@@ -1,0 +1,18 @@
+# Model weights (too large for git; see README)
+outputs/
+*.pt
+*.bin
+*.safetensors
+
+# Chinese test file with line text (not redistributed)
+chinese_test.csv
+data/*_text.csv
+
+# Python / Jupyter
+__pycache__/
+.ipynb_checkpoints/
+.venv/
+.env
+
+# OS
+.DS_Store

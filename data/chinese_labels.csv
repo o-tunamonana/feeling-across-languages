@@ -1,0 +1,268 @@
+set_id,line_no,label
+S1,1,neutral
+S1,2,sadness
+S1,3,surprise
+S1,4,joy
+S1,5,neutral
+S1,6,neutral
+S1,7,anger
+S1,8,neutral
+S1,9,joy
+S1,10,joy
+S1,11,neutral
+S1,12,anger
+S1,13,anger
+S1,14,neutral
+S1,15,neutral
+S1,16,neutral
+S1,17,neutral
+S1,18,joy
+S1,19,neutral
+S1,20,neutral
+S1,21,joy
+S1,22,surprise
+S1,23,neutral
+S1,24,joy
+S1,25,neutral
+S1,26,neutral
+S1,27,neutral
+S1,28,joy
+S1,29,joy
+S1,30,neutral
+S1,31,joy
+S1,32,neutral
+S1,33,joy
+S1,34,joy
+S1,35,surprise
+S1,36,joy
+S1,37,neutral
+S1,38,neutral
+S1,39,neutral
+S1,40,neutral
+S1,41,surprise
+S1,42,joy
+S1,43,neutral
+S1,44,surprise
+S1,45,neutral
+S1,46,neutral
+S1,47,neutral
+S1,48,surprise
+S1,49,neutral
+S1,50,joy
+S1,51,surprise
+S1,52,neutral
+S1,53,anger
+S1,54,neutral
+S1,55,neutral
+S1,56,surprise
+S1,57,joy
+S1,58,neutral
+S1,59,neutral
+S1,60,neutral
+S1,61,neutral
+S1,62,neutral
+S1,63,neutral
+S1,64,joy
+S1,65,neutral
+S1,66,joy
+S1,67,neutral
+S1,68,neutral
+S1,69,neutral
+S1,70,surprise
+S1,71,sadness
+S1,72,neutral
+S1,73,joy
+S1,74,joy
+S1,75,neutral
+S1,76,neutral
+S1,77,neutral
+S1,78,neutral
+S1,79,neutral
+S1,80,surprise
+S1,81,fear
+S1,82,joy
+S1,83,neutral
+S1,84,neutral
+S1,85,anger
+S1,86,anger
+S1,87,neutral
+S1,88,neutral
+S1,89,neutral
+S1,90,neutral
+S1,91,neutral
+S1,92,neutral
+S1,93,anger
+S1,94,"joy, anger"
+S1,95,neutral
+S1,96,fear
+S1,97,"joy, surprise"
+S1,98,neutral
+S1,99,sadness
+S1,100,neutral
+S1,101,neutral
+S1,102,neutral
+S1,103,sadness
+S1,104,surprise
+S1,105,neutral
+S1,106,neutral
+S1,107,anger
+S1,108,"sadness, joy"
+S1,109,neutral
+S1,110,neutral
+S1,111,neutral
+S1,112,joy
+S1,113,anger
+S1,114,"joy, anger"
+S1,115,"joy, anger"
+S1,116,anger
+S1,117,anger
+S1,118,neutral
+S1,119,neutral
+S1,120,neutral
+S1,121,anger
+S1,122,"surprise, anger"
+S1,123,anger
+S1,124,anger
+S1,125,fear
+S1,126,neutral
+S1,127,surprise
+S1,128,neutral
+S1,129,anger
+S1,130,"joy, fear"
+S1,131,neutral
+S1,132,neutral
+S1,133,neutral
+S1,134,fear
+S1,135,neutral
+S1,136,joy
+S1,137,neutral
+S1,138,neutral
+S1,139,neutral
+S1,140,neutral
+S1,141,joy
+S1,142,surprise
+S1,143,"surprise, joy"
+S1,144,neutral
+S1,145,neutral
+S1,146,surprise
+S1,147,neutral
+S1,148,neutral
+S1,149,neutral
+S1,150,"anger, joy"
+S1,151,"anger, surprise"
+S1,152,"anger, joy"
+S1,153,neutral
+S1,154,"anger, joy"
+S1,155,sadness
+S1,156,"sadness, joy"
+S1,157,neutral
+S1,158,neutral
+S1,159,neutral
+S1,160,neutral
+S1,161,neutral
+S1,162,"neutral, anger"
+S1,163,joy
+S1,164,neutral
+S1,165,fear
+S1,166,"neutral, surprise"
+S1,167,"surprise, joy"
+S1,168,neutral
+S1,169,neutral
+S1,170,neutral
+S1,171,neutral
+S1,172,"joy, surprise"
+S1,173,joy
+S1,174,joy
+S1,175,"neutral, anger"
+S1,176,"neutral, anger"
+S1,177,neutral
+S1,178,neutral
+S1,179,"joy, surprise"
+S1,180,joy
+S1,181,joy
+S1,182,neutral
+S1,183,neutral
+S1,184,neutral
+S1,185,joy
+S1,186,neutral
+S2,1,neutral
+S2,2,neutral
+S2,3,joy
+S2,4,neutral
+S2,5,neutral
+S2,6,neutral
+S2,7,neutral
+S2,8,neutral
+S2,9,neutral
+S2,10,"surprise, disgust"
+S2,11,"neutral, disgust"
+S2,12,joy
+S2,13,neutral
+S2,14,disgust
+S2,15,neutral
+S2,16,"joy, sadness"
+S2,17,joy
+S2,18,neutral
+S2,19,"neutral, surprise"
+S2,20,joy
+S2,21,joy
+S2,22,neutral
+S2,23,"sadness, neutral"
+S2,24,anger
+S2,25,joy
+S2,26,"neutral, surprise"
+S2,27,"neutral, joy"
+S2,28,"surprise, sadness"
+S2,29,neutral
+S2,30,neutral
+S2,31,"surprise, neutral"
+S2,32,surprise
+S2,33,"joy, sadness"
+S2,34,neutral
+S2,35,neutral
+S2,36,"sadness, anger"
+S2,37,joy
+S2,38,"anger, neutral"
+S2,39,joy
+S2,40,neutral
+S2,41,anger
+S2,42,neutral
+S2,43,"neutral, sadness"
+S2,44,surprise
+S2,45,"joy, neutral"
+S2,46,anger
+S2,47,"joy, disgust"
+S2,48,anger
+S2,49,disgust
+S2,50,"joy, disgust"
+S2,51,neutral
+S2,52,"joy, disgust"
+S2,53,"neutral, joy"
+S2,54,neutral
+S2,55,"joy, surprise"
+S2,56,surprise
+S2,57,neutral
+S2,58,neutral
+S2,59,"neutral, joy"
+S2,60,"neutral, surprise"
+S2,61,neutral
+S2,62,disgust
+S2,63,surprise
+S2,64,joy
+S2,65,neutral
+S2,66,"surprise, joy"
+S2,67,joy
+S2,68,neutral
+S2,69,neutral
+S2,70,neutral
+S2,71,neutral
+S2,72,"neutral, surprise"
+S2,73,surprise
+S2,74,"joy, surprise"
+S2,75,"neutral, joy"
+S2,76,"surprise, joy"
+S2,77,neutral
+S2,78,joy
+S2,79,neutral
+S2,80,neutral
+S2,81,joy
